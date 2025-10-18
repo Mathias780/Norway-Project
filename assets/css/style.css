@@ -1,0 +1,199 @@
+@font-face {
+    font-family: "Open Sans";
+    src: url("../fonts/Open_Sans/static/OpenSans-Regular.ttf");
+}
+@font-face {
+    font-family: "Poppins";
+    src: url("../fonts/Poppins/Poppins-Regular.ttf");
+}
+
+:root {
+    
+    /* fonts */
+    --font-primary: "Poppins", sans-serif;
+    --font-secondary: "Open Sans", sans-serif;
+
+    /* colors */
+    --color-text-bg: #ffffff;
+    --color-text: #000000;                                                                         
+}
+
+
+/* Global */
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1,h2,h3 {
+    font-family: var(--font-primary);
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+p,a {
+    font-family: var(--font-secondary);
+    font-size: 1rem;
+}
+
+body {
+    margin: 4rem;
+    background-color: var(--color-text-bg);
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    margin-bottom: 4rem;
+}
+
+
+/* Discover Nowrway section */
+
+.explore-container {
+    background-image: url(../img/Aurore\ boréal.png);
+    background-position: center;
+    background-size: cover;
+    height: 75vh;
+}
+
+.explore-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 75vh;
+    color: var(--color-text-bg);
+}
+
+h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.explore-content p {
+    font-size: 1.5rem;
+}
+
+/* About Norway Section */
+
+.about-content h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.about-flexbox {
+    display: flex;
+    align-items: stretch;
+    gap: 1.5rem;
+}
+
+.image-about-container {
+    display: flex;
+    flex: 1;
+}
+.image-about-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.paragraphe-container {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 1rem;
+    line-height: 1.6rem;
+}
+
+.paragraphe-container h3 {
+    margin-bottom: 1rem;
+}
+
+/* Norwegian Nature Section */
+
+.nature-container {
+    background: linear-gradient(
+    rgba(0, 0, 0, 0.4),
+    rgba(0, 0, 0, 0.4)
+    ),
+    url("../img/Village_bg_nature.png");
+    background-position: center;
+    background-size: cover;
+    height: 60vh;
+}
+
+.nature-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 60vh;
+    padding-inline: 4rem;
+    color: var(--color-text-bg);
+}
+
+.nature-content h2{
+    margin-bottom: 1rem;
+}
+
+/* Galllery Section */
+
+
+.gallery-container h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    letter-spacing: 0.2rem;
+}
+
+.gallery-content {
+    display: flex;
+    align-items: stretch;
+    gap: 1.2rem;
+}
+
+.gallery-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 35%;
+    
+}
+
+.gallery-image {
+    max-width: 100%;
+    height: 100%;
+}
+
+.gallery-image img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover ;
+}
+
+/* footer */
+
+
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    margin-top: 6rem;
+}
